@@ -1,0 +1,8 @@
+An Educational institute want to understand the relationship between students study hours and exam performance
+
+Our task is to:
+1. Analyse students study data
+2. Visualize the relation between study hours and marks
+3. Build a linear regression model 
+4. Predict marks for new students
+5. Visualise actural vs predicted values
